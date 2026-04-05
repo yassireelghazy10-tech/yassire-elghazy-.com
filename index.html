@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yassire El Ghazy | Web Developer</title>
+    <meta name="description" content="Portfolio de Yassire El Ghazy, Développeur Web et Étudiant en Informatique.">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Local CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-content">
+            <a href="#" class="logo">Yassire<span class="neon-text">.</span></a>
+            <ul class="nav-links">
+                <li><a href="#about">À propos</a></li>
+                <li><a href="#projects">Projets</a></li>
+                <li><a href="#diplomas">Diplômes</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section hidden section-padding">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>Hello,<br>Moi c'est <span class="neon-text">Yassire El Ghazy</span></h1>
+                    <h2 class="title-role">Web Developer & IT Student</h2>
+                    <p class="tagline">I build modern and responsive websites.</p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn primary-btn">View My Work</a>
+                        <a href="#contact" class="btn secondary-btn">Contact Me</a>
+                    </div>
+                </div>
+                <div class="hero-image-wrapper">
+                    <div class="neon-circle"></div>
+                    <img src="assets/yassire_el_ghazy_profile.png" alt="Yassire El Ghazy Profile" class="hero-image">
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section hidden section-padding">
+            <h2 class="section-title">À propos de <span class="neon-text">moi</span></h2>
+            <div class="about-container">
+                <div class="about-text">
+                    <p>
+                        Je m'appelle Yassire El Ghazy, j’ai 18 ans et je suis étudiant en informatique.
+                        Passionné par le développement web, je maîtrise HTML, CSS, JavaScript et PHP.
+                    </p>
+                    <p>
+                        Je suis motivé à améliorer mes compétences en continu et à travailler sur des projets réels 
+                        qui ont un véritable impact. Mon objectif est de créer des expériences en ligne fluides, modernes et 
+                        centrées sur l'utilisateur.
+                    </p>
+                    <div class="skills-showcase">
+                        <span class="skill-tag"><i class="fab fa-html5"></i> HTML5</span>
+                        <span class="skill-tag"><i class="fab fa-css3-alt"></i> CSS3</span>
+                        <span class="skill-tag"><i class="fab fa-js"></i> JavaScript</span>
+                        <span class="skill-tag"><i class="fab fa-php"></i> PHP</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section hidden section-padding">
+            <h2 class="section-title">Mes <span class="neon-text">Projets</span></h2>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card">
+                    <div class="project-image-placeholder">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <div class="project-info">
+                        <h3>La Table d'Or</h3>
+                        <p>Site web dynamique pour un restaurant avec menu interactif et formulaire de contact complet.</p>
+                        <div class="tech-stack">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JS</span>
+                            <span>PHP</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 2 -->
+                <div class="project-card">
+                    <div class="project-image-placeholder">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <div class="project-info">
+                        <h3>E-learning Platform Concept</h3>
+                        <p>Maquette UI/UX pour une plateforme d'apprentissage en ligne moderne et responsive.</p>
+                        <div class="tech-stack">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JS</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Diplomas Section -->
+        <section id="diplomas" class="diplomas-section hidden section-padding">
+            <h2 class="section-title">Diplômes & <span class="neon-text">Certifications</span></h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Formation en Maintenance Informatique</h3>
+                        <p class="timeline-status in-progress">En cours</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Diplôme en Développement Web</h3>
+                        <p class="timeline-status">Terminé</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Attestation en Bureautique</h3>
+                        <p class="timeline-status">Terminé</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section hidden section-padding">
+            <h2 class="section-title">Me <span class="neon-text">Contacter</span></h2>
+            
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Parlons de votre projet !</h3>
+                    <p>Vous avez une idée en tête, ou vous cherchez un développeur passionné pour votre équipe ? N'hésitez pas à me contacter.</p>
+                    
+                    <div class="info-item">
+                        <i class="fas fa-envelope neon-text"></i>
+                        <a href="mailto:yassireelghazy10@gmail.com">yassireelghazy10@gmail.com</a>
+                    </div>
+                    
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/in/yassire-el-ghazy-a670103a8" target="_blank" aria-label="LinkedIn" class="social-icon">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="https://github.com/yassireelghazy10-tech" target="_blank" aria-label="GitHub" class="social-icon">
+                            <i class="fab fa-github"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Nom</label>
+                        <input type="text" id="name" required placeholder="Votre nom complet">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" required placeholder="votre.email@exemple.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" rows="5" required placeholder="Comment puis-je vous aider ?"></textarea>
+                    </div>
+                    <button type="submit" class="btn primary-btn submit-btn">
+                        <span>Envoyer</span>
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                    <div id="form-status" class="form-status"></div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Yassire El Ghazy. Tous droits réservés.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
